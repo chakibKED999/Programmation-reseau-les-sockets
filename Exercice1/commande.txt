@@ -1,0 +1,19 @@
+# TP3 - Exercice 1 : Date et heure via Sockets TCP (Port 5000)
+
+## 1. Compiler (depuis TP3/Exercice1)
+mkdir bin -Force | Out-Null
+javac -encoding UTF-8 -d bin *.java
+
+## 2. Terminal 1 - Lancer le serveur
+java -cp bin Serveur
+
+# Optionnel : arrêter automatiquement le serveur après 1 client (ex: pour test rapide)
+# java -cp bin Serveur 1
+
+## 3. Terminal 2 - Lancer le client
+java -cp bin Client
+
+## Ou depuis le dossier racine TP3 :
+javac -encoding UTF-8 -d "Exercice1\bin" "Exercice1\*.java"
+java -cp "Exercice1\bin" Serveur
+java -cp "Exercice1\bin" Client

@@ -1,0 +1,19 @@
+# TP3 - Exercice 5 : Serveur / Client DNS via Sockets UDP (Port 5005)
+
+## 1. Compiler (depuis TP3/Exercice5)
+mkdir bin -Force | Out-Null
+javac -encoding UTF-8 -d bin *.java
+
+## 2. Terminal 1 - Lancer le serveur DNS
+java -cp bin Serveur
+
+# Optionnel : arrêter automatiquement après 2 requêtes (ex: pour test rapide)
+# java -cp bin Serveur 2
+
+## 3. Terminal 2 - Lancer le client DNS (exemples à saisir : google.com ou inconnu.dz)
+java -cp bin Client
+
+## Ou depuis le dossier racine TP3 :
+javac -encoding UTF-8 -d "Exercice5\bin" "Exercice5\*.java"
+java -cp "Exercice5\bin" Serveur
+java -cp "Exercice5\bin" Client

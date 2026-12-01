@@ -1,0 +1,16 @@
+# TP3 - Exercice 3 : Echo TCP/IP via Sockets TCP (Port 5002)
+
+## 1. Compiler (depuis TP3/Exercice3)
+mkdir bin -Force | Out-Null
+javac -encoding UTF-8 -d bin *.java
+
+## 2. Terminal 1 - Lancer le serveur
+java -cp bin Serveur
+
+## 3. Terminal 2 - Lancer le client (tapez 'bye' pour terminer)
+java -cp bin Client
+
+## Ou depuis le dossier racine TP3 :
+javac -encoding UTF-8 -d "Exercice3\bin" "Exercice3\*.java"
+java -cp "Exercice3\bin" Serveur
+java -cp "Exercice3\bin" Client

@@ -1,0 +1,16 @@
+# TP3 - Exercice 2 : Communication interactive via Sockets TCP (Port 5001)
+
+## 1. Compiler (depuis TP3/Exercice2)
+mkdir bin -Force | Out-Null
+javac -encoding UTF-8 -d bin *.java
+
+## 2. Terminal 1 - Lancer le serveur
+java -cp bin Serveur
+
+## 3. Terminal 2 - Lancer le client (tapez 'end' pour terminer)
+java -cp bin Client
+
+## Ou depuis le dossier racine TP3 :
+javac -encoding UTF-8 -d "Exercice2\bin" "Exercice2\*.java"
+java -cp "Exercice2\bin" Serveur
+java -cp "Exercice2\bin" Client
